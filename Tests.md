@@ -1,5 +1,3 @@
-# Tests
-
 The tests run on the desktop and need nothing but a C++17 compiler and cmake: no Bluetooth.
 
 ```

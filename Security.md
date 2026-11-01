@@ -1,5 +1,3 @@
-# Security
-
 CTS has **no authentication of its own**: it relies on BLE pairing. Keep in mind:
 
 - **Reading** the time is possible for every device in range (unless you make the characteristic require encryption). The time that you read from an unknown device is not trustworthy: do not use it for certificates or for security decisions.

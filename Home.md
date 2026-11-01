@@ -1,5 +1,3 @@
-# TinyCTS
-
 A minimal, header-only Bluetooth Low Energy **Current Time Service** (CTS) client and server for Arduino and the desktop. See the [README](https://github.com/pschatzmann/TinyCTS) for the features and a quick start.
 
 - [Class Documentation](https://pschatzmann.github.io/TinyCTS/annotated.html)

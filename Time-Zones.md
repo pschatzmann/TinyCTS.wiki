@@ -1,5 +1,3 @@
-# Time Zones
-
 CTS does not use time zone names or POSIX TZ strings like [TinyNTP](https://github.com/pschatzmann/TinyNTP). It sends two numbers in the **Local Time Information** characteristic:
 
 | Value | Unit | Example (Zurich in summer) |

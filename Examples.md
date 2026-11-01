@@ -1,5 +1,3 @@
-# Examples
-
 | Example | |
 |---|---|
 | `cts-client` | Reads the time from a BLE device that offers the Current Time Service and prints it every second |

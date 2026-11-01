@@ -1,5 +1,3 @@
-# Bluetooth Stacks
-
 `TinyCTSClient` and `TinyCTSServer` have the same functions on all platforms. `TinyCTS.h` selects the Bluetooth stack from the board:
 
 | Platform | Stack | Needs |

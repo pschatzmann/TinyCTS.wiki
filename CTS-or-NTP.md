@@ -1,5 +1,3 @@
-# CTS or NTP?
-
 [TinyNTP](https://github.com/pschatzmann/TinyNTP) gets the time from a server on the network. TinyCTS gets it from a device that is next to you, over Bluetooth. Neither is better in general: they solve different problems.
 
 ## What TinyCTS gives you

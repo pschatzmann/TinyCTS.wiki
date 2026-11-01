@@ -1,5 +1,3 @@
-# Command Line Tool
-
 `tinycts` is the desktop counterpart of `tinyntp` (Linux, macOS and Windows). It is built on `TinyCTSClient` and `TinyCTSServer`.
 
 ## Build

@@ -1,5 +1,3 @@
-# Server Time Sources
-
 `TinyCTSServer::begin()` takes a `TinyCTSTimeSource`: an object that knows the current UTC time in milliseconds since 1970-01-01. While `getTimeMs()` returns 0 (time not known), the server reports a Current Time with an unknown date.
 
 | Class | Time from |
